@@ -11,7 +11,7 @@
 
 ## 📖 Overview
 
-**TachyonDeck** is the sleek, universally adaptable counterpart to the headless **[TachyonFlux](https://github.com/xuoxod/tachyonflux)** edge node. 
+**TachyonDeck** is the sleek, universally adaptable counterpart to the headless **[TachyonFlux](https://github.com/rmediatech/tachyonflux)** edge node. 
 
 Instead of clunky terminals or complicated VPN setup files, TachyonDeck establishes a direct, end-to-end encrypted connection right to your private servers, presenting an elegant management dashboard right on your mobile screen.
 

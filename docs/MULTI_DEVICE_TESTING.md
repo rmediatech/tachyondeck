@@ -19,7 +19,7 @@ Because TachyonDeck utilizes true native WebRTC data channels, standard "Expo Go
 
 1. On your primary development machine, open your terminal and run:
    ```bash
-   cd /home/emhcet/private/projects/desktop/mobile/tachyondeck
+   cd $HOME/tachyondeck
    npm install
    eas build --profile development --platform android
    ```
