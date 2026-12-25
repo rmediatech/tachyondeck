@@ -51,3 +51,6 @@ npm run test
 
 - **Strict Validation:** Always run the local test suites to ensure edge-node architectural safety before submitting updates.
 - **Clean Architecture:** Interface modules are elegantly uncoupled from the under-the-hood encryption drivers, allowing for continuous UI evolution without risking tunnel stability.
+
+---
+Part of the **[RMediaTech](https://rmediatech.com)** sovereign engineering ecosystem — flat-rate real-time voice & video infrastructure ([Pricing](https://rmediatech.com/#pricing)) and dedicated single-tenant servers ([Inquire](https://rmediatech.com/#dedicated-node-inquiry)).
